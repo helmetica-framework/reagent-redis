@@ -1,3 +1,32 @@
 = Release notes
 
-TODO: notable changes per version.
+== 0.1.2
+
+* `service.storage` must be a valid quantity, and a claim cannot decrease it.
+* The credentials Secret is named after the claim, or `credentials.prefix`, plus a hash of the claim's group and kind. `credentials.targetSecret` is gone.
+* `billing` is no longer settable on a claim.
+
+== 0.1.0
+
+* Fixes the alert on the replica count, which compared it wrongly when it was reported as an integer.
+
+== 0.0.12
+
+* The replica count is reported for billing.
+
+== 0.0.11
+
+* Uses the renamed framework resources: `ClaimDefinition`, `ClaimRevision` and `NetworkConfig`. Needs a framework with these names.
+
+== 0.0.10
+
+* All images are pinned explicitly.
+
+== 0.0.9
+
+* `network.expose` makes Redis reachable from outside the cluster, see xref:how-tos/expose.adoc[Expose outside the cluster].
+* Billing data is collected.
+
+== 0.0.1 to 0.0.8
+
+* First releases: Redis with Sentinel, alerts, backups and network policies built on azoth.
