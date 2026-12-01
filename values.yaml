@@ -254,7 +254,6 @@ redis:
         cpu: "cel: cel.bind(n, int(values.service.plan.split('-')[1]), string(n * 250) + 'm')"
         memory: "cel: cel.bind(n, int(values.service.plan.split('-')[1]), string(n) + 'Gi')"
       limits:
-        cpu: "cel: cel.bind(n, int(values.service.plan.split('-')[1]), string(n * 250) + 'm')"
         memory: "cel: cel.bind(n, int(values.service.plan.split('-')[1]), string(n) + 'Gi')"
 
     startupProbe:

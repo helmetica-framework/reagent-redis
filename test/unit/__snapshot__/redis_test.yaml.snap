@@ -1039,7 +1039,6 @@ renders 7.2:
                 timeoutSeconds: 15
               resources:
                 limits:
-                  cpu: 250m
                   memory: 1Gi
                 requests:
                   cpu: 250m
@@ -3040,7 +3039,6 @@ renders in ha:
                 timeoutSeconds: 15
               resources:
                 limits:
-                  cpu: 250m
                   memory: 1Gi
                 requests:
                   cpu: 250m
@@ -4942,7 +4940,6 @@ renders the newest 8:
                 timeoutSeconds: 15
               resources:
                 limits:
-                  cpu: 250m
                   memory: 1Gi
                 requests:
                   cpu: 250m
@@ -6543,7 +6540,6 @@ renders what it rendered last time:
                 timeoutSeconds: 15
               resources:
                 limits:
-                  cpu: 250m
                   memory: 1Gi
                 requests:
                   cpu: 250m
@@ -8144,7 +8140,6 @@ renders without backups:
                 timeoutSeconds: 15
               resources:
                 limits:
-                  cpu: 250m
                   memory: 1Gi
                 requests:
                   cpu: 250m
