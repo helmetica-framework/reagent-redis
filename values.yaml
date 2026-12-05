@@ -175,9 +175,9 @@ versions:
   # renovate: datasource=docker depName=public.ecr.aws/docker/library/redis versioning=regex:^(?<major>7)\.(?<minor>2)\.(?<patch>\d+)-alpine$
   '7.2': 7.2.17-alpine@sha256:2f66de68111e64c3927859f158f8e666066dae2b97d9f82770a6f37a5aa1c335
   # renovate: datasource=docker depName=public.ecr.aws/docker/library/redis versioning=regex:^(?<major>8)\.(?<minor>2)\.(?<patch>\d+)-alpine$
-  '8.2': 8.2.11-alpine@sha256:fe9daae35cd4fd6ec22416aa4fe0cf6b3e36741e06ff45b9986253fe2a81c041
+  '8.2': 8.2.12-alpine@sha256:5e9ef054b1f251c142f0a53df4e3dba564aa7add60039bade65cf7e53cb8faa0
   # renovate: datasource=docker depName=public.ecr.aws/docker/library/redis versioning=regex:^(?<major>8)\.(?<minor>\d+)\.(?<patch>\d+)-alpine$
-  '8.x': 8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+  '8.x': 8.12.1-alpine@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434
 
 # Debug holds methods to debug the Helmetica bundle.
 debug:
