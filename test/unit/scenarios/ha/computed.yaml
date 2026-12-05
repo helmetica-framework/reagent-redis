@@ -19,7 +19,7 @@ redis:
   haproxy:
     enabled: true
   image:
-    tag: 8.2.11-alpine@sha256:fe9daae35cd4fd6ec22416aa4fe0cf6b3e36741e06ff45b9986253fe2a81c041
+    tag: 8.2.12-alpine@sha256:5e9ef054b1f251c142f0a53df4e3dba564aa7add60039bade65cf7e53cb8faa0
   persistentVolume:
     size: 10Gi
   redis:
