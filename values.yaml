@@ -207,6 +207,10 @@ redis:
   podDisruptionBudget:
     maxUnavailable: 1
 
+  # Let the replicas reach each other. The framework policy opens the claim namespaces only.
+  networkPolicy:
+    enabled: "cel: values.service.replicas > 1"
+
   configmapTest:
     image:
       repository: koalaman/shellcheck
@@ -214,6 +218,8 @@ redis:
 
   haproxy:
     enabled: "cel: values.service.replicas > 1"
+    networkPolicy:
+      enabled: "cel: values.service.replicas > 1"
     image:
       repository: public.ecr.aws/docker/library/haproxy
       tag: 3.5.0-alpine@sha256:41a4f3b35868f48abfb9627e7a4d488da2b81874a3c9d2e53b0d3493a09e31a1
