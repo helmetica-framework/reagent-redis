@@ -216,7 +216,7 @@ redis:
     enabled: "cel: values.service.replicas > 1"
     image:
       repository: public.ecr.aws/docker/library/haproxy
-      tag: 3.4.8-alpine@sha256:8aa6458a9d22a8364a2d2ee9ce93de0cc4a2789e3cf63f0b44adc972863724d7
+      tag: 3.5.0-alpine@sha256:41a4f3b35868f48abfb9627e7a4d488da2b81874a3c9d2e53b0d3493a09e31a1
 
   exporter:
     enabled: true
