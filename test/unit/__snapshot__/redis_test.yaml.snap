@@ -1314,7 +1314,7 @@ renders 7.2:
         - args:
             - --shell=sh
             - /readonly-config/init.sh
-          image: koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+          image: koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
           name: check-init
           resources: {}
           securityContext:
@@ -3522,7 +3522,7 @@ renders in ha:
         - args:
             - --shell=sh
             - /readonly-config/init.sh
-          image: koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+          image: koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
           name: check-init
           resources: {}
           securityContext:
@@ -5215,7 +5215,7 @@ renders the newest 8:
         - args:
             - --shell=sh
             - /readonly-config/init.sh
-          image: koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+          image: koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
           name: check-init
           resources: {}
           securityContext:
@@ -6815,7 +6815,7 @@ renders what it rendered last time:
         - args:
             - --shell=sh
             - /readonly-config/init.sh
-          image: koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+          image: koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
           name: check-init
           resources: {}
           securityContext:
@@ -8415,7 +8415,7 @@ renders without backups:
         - args:
             - --shell=sh
             - /readonly-config/init.sh
-          image: koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+          image: koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
           name: check-init
           resources: {}
           securityContext:
