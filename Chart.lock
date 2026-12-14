@@ -4,6 +4,6 @@ dependencies:
   version: 0.0.7
 - name: redis-ha
   repository: oci://ghcr.io/dandydeveloper/charts
-  version: 4.42.0
-digest: sha256:52c265bc2a30ef710dcaf0282475f0dd7ddb828f2d8192b1623a97838adad9c2
-generated: "2026-12-14T07:49:56.935183644Z"
+  version: 4.44.0
+digest: sha256:8816d004b7f20f1b4956de3fc0b0c3548f498b07fe143564770a0ea099995073
+generated: "2026-12-14T14:27:45.3695004Z"
