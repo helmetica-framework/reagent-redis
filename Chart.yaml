@@ -1,4 +1,7 @@
 apiVersion: v2
+annotations:
+  # Prefixes the chart name in the API group: v<major>.<vendor><chart name>
+  crd.bundle.helmetica.io/vendor: vshn
 dependencies:
 # The framework's shared templates. templates/azoth.yaml is what renders them.
 - name: azoth
