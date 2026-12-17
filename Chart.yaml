@@ -7,7 +7,7 @@ dependencies:
 - alias: redis
   name: redis-ha
   repository: oci://ghcr.io/dandydeveloper/charts
-  version: 4.44.0
+  version: 4.51.0
 name: redis
 type: application
 version: 0.1.3
