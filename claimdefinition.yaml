@@ -27,12 +27,12 @@ items:
 - apiVersion: chrysopoeia.helmetica.io/v1
   kind: ClaimDefinition
   metadata:
-    name: v0.helmeticaredis
+    name: v0.vshnredis
     namespace: syn-helmetica-framework
   spec:
     crdNames:
-      kind: HelmeticaRedis
-      plural: helmeticaredis
+      kind: Redis
+      plural: redis
     reference:
       apiVersion: source.toolkit.fluxcd.io/v1
       kind: OCIRepository
@@ -46,8 +46,8 @@ kind: List
 metadata:
   resourceVersion: ""
 ---
-apiVersion: v0.helmeticaredis.helmetica-bundles.io/bundle
-kind: HelmeticaRedis
+apiVersion: v0.vshnredis.helmetica-bundles.io/bundle
+kind: Redis
 metadata:
   name: example
 spec: {}
