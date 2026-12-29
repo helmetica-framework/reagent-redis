@@ -13,4 +13,4 @@ dependencies:
   version: 4.44.0
 name: redis
 type: application
-version: 0.1.3
+version: 0.1.4

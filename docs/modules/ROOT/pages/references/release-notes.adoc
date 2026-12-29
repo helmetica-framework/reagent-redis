@@ -1,5 +1,11 @@
 = Release notes
 
+== 0.1.4
+
+* The API group is now `v0.vshnredis.helmetica-bundles.io`. Existing claims in the old group are not migrated.
+* Instances with more than one replica get network policies that let the Redis and HAProxy pods reach each other.
+* Updates redis-ha to 4.44.0, Redis to 8.2.13 and 8.12.2, HAProxy to 3.5.0 and redis_exporter to v1.100.0.
+
 == 0.1.2
 
 * `service.storage` must be a valid quantity, and a claim cannot decrease it.
